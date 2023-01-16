@@ -17,8 +17,8 @@ In the [MNIST project](https://github.com/E-delweiss/HomeMade_FaceID/tree/main/i
 
 
 <p align="center">
-  <img src="https://github.com/E-delweiss/HomeMade_FaceID/tree/main/main_project/FaceVerification/imgs/model_structure.png?raw=true" alt="model_structure" width="400"/>
-  <img src="https://github.com/E-delweiss/HomeMade_FaceID/tree/main/main_project/FaceVerification/imgs/triplet_loss.png?raw=true" alt="triplet_loss" width="400"/>
+  <img src="https://github.com/E-delweiss/HomeMade_FaceID/blob/main/main_project/FaceVerification/imgs/model_structure.png?raw=true" alt="model_structure" width="400"/>
+  <img src="https://github.com/E-delweiss/HomeMade_FaceID/blob/main/main_project/FaceVerification/imgs/triplet_loss.png?raw=true" alt="triplet_loss" width="400"/>
 </p>
 
 # Composition of the dataset
